@@ -1,0 +1,161 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Sriracha&display=swap');
+
+@font-face {
+    font-family:'love';
+    src: url(fonts/Mf\ Love\ Song.ttf) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+html,body{
+    width: 100vw;
+    height: 100vh;
+    text-align: center;
+    margin: auto;
+
+}
+header{
+    padding: 10px;
+    font-family: normal, 400, "Passion One", sans-serif;
+}
+header,a{
+    background-color: rgb(28, 28, 68);
+    color:white;
+    width: 100%;
+    text-decoration: none;
+  
+}
+a{
+    font-weight: bolder;
+    
+    
+}
+div>pre>h1{
+    font-family: 'love', Times, serif;
+    font-size: 1,5em;
+    font-weight: normal;
+}
+div>pre{
+    text-align: justify;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.623);
+    width: 100%;
+    color: white;
+    overflow: hidden;
+   
+}
+div#imagem1{
+    background-image: url(bluesky.png);
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: cover;
+    overflow: hidden;
+    background-attachment: fixed;
+
+
+
+}
+div#imagem2{
+    background-image: url(beenature.png);
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-size: cover;
+    overflow: hidden;
+    background-attachment: fixed;
+
+
+    
+}
+div#imagem3{
+    background-image: url(coffe.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+    overflow: hidden;
+    background-attachment: fixed;
+
+    
+}
+div.texto{
+    background-color:rgba(0, 0, 0, 0.849);
+    width: 100%;
+}
+
+@media screen and (min-width:980px){
+
+    body{
+        width: 100vw;
+        height: 100vh;
+        text-align: center;
+        
+    }
+    main{
+        width: 80vw;
+        margin: auto;
+    }
+    div>pre{
+    text-align: justify;
+    padding: 10px;
+    width: 45%;
+    color: white;
+    border-color: black;
+    box-shadow: 2xp 2px 2px 2px;
+    
+    
+
+   
+}
+div#imagem1{
+    background-image: url(bluesky.png);
+    background-repeat: no-repeat;
+    background-position:bottom center;
+    background-size: cover;
+    overflow: hidden;
+
+
+
+}
+div#imagem2{
+    background-image: url(beenature.png);
+    background-repeat: no-repeat;
+    background-position: left right;
+    background-size: cover;
+    overflow: hidden;
+
+
+    
+}
+div#imagem3{
+    background-image: url(coffe.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: cover;
+    overflow: hidden;
+
+    
+}
+div.texto{
+    background-color: white;
+
+}
+div.texto>pre{
+     color: black;
+     background-color: white;
+     border-color: black;
+     box-shadow: 2xp 2px 5px 5px;
+
+}
+main>div{
+    box-shadow: 2px 2px 2px 1px;
+}
+}
